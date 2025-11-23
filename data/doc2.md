@@ -1,0 +1,1 @@
+Good data science includes clear problem definitions, data preprocessing, embeddings, evaluation and continuous improvements. Communication and delivery also matter.

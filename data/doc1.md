@@ -1,0 +1,1 @@
+AvivoAI is a company focused on AI-driven solutions and data automation. It develops intelligent platforms that help users make better decisions using machine learning and RAG.

@@ -1,0 +1,1 @@
+AvivoAI values innovation, data-driven execution and teamwork. The mission is to enhance real world productivity with artificial intelligence.
